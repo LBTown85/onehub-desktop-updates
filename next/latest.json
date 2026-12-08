@@ -1,11 +1,11 @@
 {
-  "version": "0.4.0",
-  "notes": "ONEhub Desktop 0.4.0.",
-  "pub_date": "2026-11-07T02:59:50Z",
+  "version": "0.4.1",
+  "notes": "ONEhub Desktop 0.4.1.",
+  "pub_date": "2026-12-08T20:34:49Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVE41TlpWMmMyVVY1QUZ6cUhIQ2lRYVJMdDB0ek94WWsxbGFhWUtMaEMxdjB2WE01blI1VkphMm9PVk0ybjl6SytGbHBvTmlDSEhGVHdlc1lVTlFsVTVXWTYwOUU2TmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MDIwMzQ1CWZpbGU6T05FaHViXzAuNC4wX3g2NC1zZXR1cC5leGUKanhiOEtMSDNKZVhkOEt4cXZsblQ2RlpBZWhvNFVUcGRyMldjMjg3cHZ0NHpyOFkvc3hndk5laE1SVnVTK2tLbW5wOXRFZWdZWkxsSlprVk9VWnJqQWc9PQo=",
-      "url": "https://portal.squareonemedia.us/desktop/ONEhub_0.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVE41TlpWMmMyVVdWaWRpaC9lSE5ZNGV2dGNZMTJXOW9rZ29YMkFqdHpabjU5cW14VzFqZDlBempPUkExYkE4WnpLZUowRzFyT1lhWWM2bkk5NWRSMExIN2Y0K0MxSlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzYyMDE3CWZpbGU6T05FaHViXzAuNC4xX3g2NC1zZXR1cC5leGUKa0RKV3JZV2xYZWR6L2c5aXpHbkd3UC9NSHRsQldTVGZwSW1KTFN6UUI1L01QUk5aYVd0Sk1yZ0g1Q1R5QXRCRll2K0NRam5ScnRqditVeGhvQ0FrQUE9PQo=",
+      "url": "https://portal.squareonemedia.us/desktop/ONEhub_0.4.1_x64-setup.exe"
     }
   }
 }
